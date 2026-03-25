@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CodeWave ICT Services</title>
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background: #007BFF;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+        }
+        section {
+            padding: 20px;
+        }
+        .services {
+            display: flex;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 15px;
+            border-radius: 10px;
+            width: 30%;
+        }
+        button {
+            background: #007BFF;
+            color: white;
+            padding: 10px;
+            border: none;
+            cursor: pointer;
+        }
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CodeWave ICT Services</h1>
+    <p>Your Partner in Digital Solutions</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome!</h2>
+    <p>We provide high-quality ICT services to help your business grow online.</p>
+    <button onclick="showMessage()">Request Quote</button>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services">
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h3>Web Development</h3>
+            <p>We create responsive websites for businesses.</p>
+            <p><strong>Price: ₱5,000</strong></p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h3>Programming Tutorials</h3>
+            <p>Learn coding with beginner-friendly lessons.</p>
+            <p><strong>Price: ₱1,500</strong></p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/300">
+            <h3>Tech Support</h3>
+            <p>Fix computer issues and remove viruses.</p>
+            <p><strong>Price: ₱800</strong></p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Your Name" required><br><br>
+        <input type="email" placeholder="Your Email" required><br><br>
+        <textarea placeholder="Message" required></textarea><br><br>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p>Email: codewave@gmail.com</p>
+    <p>Phone: 09123456789</p>
+    <p>Location: Antique, Philippines</p>
+</section>
+
+<footer>
+    <p>© 2026 CodeWave ICT Services</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("Thank you! We will contact you soon.");
+}
+
+function submitForm(event) {
+    event.preventDefault();
+    alert("Message Sent Successfully!");
+}
+</script>
+
+</body>
+</html>
